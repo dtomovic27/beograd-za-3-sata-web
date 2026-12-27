@@ -14,20 +14,20 @@
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="znak.svg" type="image/svg+xml">
-<link rel="stylesheet" href="stil.css?v=0b2dd50f5856">
-<link rel="modulepreload" href="main.js?v=a6ba74fb92a7">
+<link rel="stylesheet" href="stil.css?v=f7d5131b2c63">
+<link rel="modulepreload" href="main.js?v=4f577b70b284">
 <link rel="preload" href="barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 <noscript>Za prikaz mape uključi JavaScript. Enable JavaScript to view the map.</noscript>
 <main id="scena">
-  <div id="mapa"></div>
+  <div id="mapa" role="region"></div>
   <div id="natpisi"></div>
   <nav id="alati">
     <button id="mrak"></button><button id="jezik"></button><button id="meni" aria-haspopup="dialog"></button>
   </nav>
   <aside id="kontrole">
-    <button id="pogled"></button>
+    <div id="koraci"><button id="korak" hidden></button><button id="pogled"></button></div>
     <button id="gdesam" class="okruglo" aria-pressed="false"></button>
     <button id="plus" class="okruglo"></button>
     <button id="minus" class="okruglo"></button>
@@ -51,6 +51,6 @@
 <div class="veze"><a href="podaci.json" id="podaci">Podaci · ODbL</a><a href="licence.txt" id="licence">Licence</a></div>
 <form method="dialog"><button>Zatvori</button></form>
 </dialog>
-<script type="module" src="main.js?v=a6ba74fb92a7"></script>
+<script type="module" src="main.js?v=4f577b70b284"></script>
 </body>
 </html>
