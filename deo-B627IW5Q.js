@@ -1,0 +1,1 @@
+var M=111320*Math.cos(44.821*Math.PI/180),a=[44.69265,20.5155],x=[44.69618,20.51445],c=[44.68908,20.51592],o={x:3390,y:-8250,pola:950,dno:62,spusti:85},e=([t,n])=>[Math.round(o.x+(n-a[1])*M),Math.round(o.y+(t-a[0])*111132)],p=t=>t<-7e3,A=t=>-6300-2500*Math.max(0,1-((t-o.x)/2700)**2);export{x as a,c as b,o as c,e as d,p as e,A as f};
